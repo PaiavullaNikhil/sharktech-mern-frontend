@@ -1,6 +1,6 @@
 # CodeCraft - Software Engineering Website
 
-A modern, responsive React landing page built with React 19, Tailwind CSS v4, and Vite. Features smooth animations, video testimonials, and a fully validated contact form.
+A modern, responsive React landing page built with React 19, Tailwind CSS v4. Features smooth animations, video testimonials, and a fully validated contact form.
 
 ## Tech Stack
 
